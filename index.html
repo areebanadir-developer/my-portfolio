@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-logo text-white">Areeba</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="hero-eyebrow">✦ Web Developer</p>
+            <h1 class="hero-name">Areeba<br><em>Ansari</em></h1>
+            <p class="hero-desc">
+                I craft beautiful, functional web experiences — from pixel-perfect interfaces to robust back-end logic.
+                Turning ideas into digital reality, one line of code at a time.
+            </p>
+            <div class="hero-btns">
+                <a href="#project" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-outline">Get In Touch</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="avatar-ring">
+                <div class="avatar-inner">
+                    <img src="img1.jpeg" alt="Areeba Ansari">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about container-fluid" id="about">
+        <div class="about-grid">
+            <div class="about-text reveal-left">
+                <p class="about-label">Who I Am?</p>
+                <h2 class="about-title">Passionate about the web & its possibilities.</h2>
+                <div class="about-line"></div>
+                <p>Hi! I'm Areeba Ansari, a dedicated Web Developer with a passion for building elegant, user-centered
+                    digital experiences. I love the intersection of design and technology — where creativity meets
+                    logic.</p>
+                <p>I specialize in crafting responsive, accessible, and performant websites. Whether it's a sleek
+                    front-end interface or a full-stack application, I bring attention to detail and a problem-solving
+                    mindset to every project.</p>
+                <p>When I'm not coding, I'm exploring new technologies, contributing to projects, and constantly
+                    leveling up my skills.</p>
+            </div>
+
+            <div class="about-stats reveal-right">
+                <div class="stat-card">
+                    <div class="stat-num">10+</div>
+                    <div class="stat-line"></div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">5+</div>
+                    <div class="stat-line"></div>
+                    <div class="stat-label">Technologies</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">3</div>
+                    <div class="stat-line"></div>
+                    <div class="stat-label">Languages Spoken</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">∞</div>
+                    <div class="stat-line"></div>
+                    <div class="stat-label">Passion for Learning</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="education container-fluid" id="education">
+        <div class="container">
+            <div class="edu-eyebrow">✦ My Journey</div>
+            <h2 class="edu-title">Education & <em>Certifications</em></h2>
+            <div class="edu-divider"></div>
+
+            <div class="edu-sub">Formal Education</div>
+            <div class="edu-timeline">
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="edu-year">2021 - 2023</div>
+                    <div class="edu-deg">Bachelors of Commerce (B.COM)</div>
+                    <div class="edu-institute">Shah Abdul Latif University Khairpur</div>
+                    <span class="edu-badge green">Completed 2023</span>
+                </div>
+
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="edu-year">2018 - 2019</div>
+                    <div class="edu-deg">Intermediate (Commerce)</div>
+                    <div class="edu-institute">Govt. Agha Nizamuddin Girl Degree College Sukkur</div>
+                    <span class="edu-badge green">Completed</span>
+                </div>
+            </div>
+
+            <div class="edu-sub">Certifications</div>
+            <div class="edu-cert-grid" id="certGrid">
+                <div class="edu-cert reveal">
+                    <div class="edu-cert-icon">💻</div>
+                    <div>
+                        <div class="edu-cert-name">Modern Web Development</div>
+                        <div class="edu-cert-org">Saylani Welfare Institute</div>
+                        <span class="edu-cert-status ongoing">In Progress</span>
+                    </div>
+                </div>
+
+                <div class="edu-cert reveal">
+                    <div class="edu-cert-icon">📊</div>
+                    <div>
+                        <div class="edu-cert-name">MS Office</div>
+                        <div class="edu-cert-org">Microsoft Certification</div>
+                        <span class="edu-cert-status done">Completed</span>
+                        <button class="cert-view-btn" data-bs-toggle="modal" data-bs-target="#certModal2">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="edu-cert reveal">
+                    <div class="edu-cert-icon">💼</div>
+                    <div>
+                        <div class="edu-cert-name">Web Development Internship</div>
+                        <div class="edu-cert-org">Internee.pk</div>
+                        <span class="edu-cert-status done">Completed</span>
+                        <button class="cert-view-btn" data-bs-toggle="modal" data-bs-target="#certModal1">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skill container-fluid" id="skill">
+        <div class="container">
+            <p class="skill-label">What I Know</p>
+            <h2 class="skill-heading">Skills & <em>Technologies</em></h2>
+            <div class="skill-divider"></div>
+
+            <div class="flip-grid">
+
+                <div class="flip-card reveal">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <div class="flip-icon">
+                                <i class="fa-brands fa-html5"></i>
+                            </div>
+                            <h3>Frontend</h3>
+                            <span class="fc-badge know">What I Know</span>
+                            <p class="flip-hint">hover to explore</p>
+                        </div>
+
+                        <div class="flip-back">
+                            <h4>Frontend Skill</h4>
+                            <ul>
+                                <li>HTML5 &amp; CSS3</li>
+                                <li>JavaScript (ES6+)</li>
+                                <li>Bootstrap 5</li>
+                                <li>Responsive Design</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card reveal">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <div class="flip-icon">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+                            <h3>Tools</h3>
+                            <span class="fc-badge tools">Also Use</span>
+                            <p class="flip-hint">hover to explore</p>
+                        </div>
+
+                        <div class="flip-back">
+                            <h4>Dev Tools</h4>
+                            <ul>
+                                <li>Git &amp; GitHub</li>
+                                <li>VS Code</li>
+                                <li>MS Office</li>
+                                <li>Postman</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card reveal">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <div class="flip-icon">
+                                <i class="fa-solid fa-pen-ruler"></i>
+                            </div>
+                            <h3>UI/UX & Design</h3>
+                            <span class="fc-badge design">Creative Side</span>
+                            <p class="flip-hint">hover to explore</p>
+                        </div>
+
+                        <div class="flip-back">
+                            <h4>Design Skills</h4>
+                            <ul>
+                                <li>Figma</li>
+                                <li>Canva</li>
+                                <li>Wireframing</li>
+                                <li>Color Theory</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="project" id="project">
+        <div class="container-fluid">
+            <div class="pro-eyebrow">✦ My Work</div>
+            <h2 class="pro-title">Featured <em>Projects</em></h2>
+            <div class="pro-divider"></div>
+
+            <div class="container">
+                <div class="row g-4">
+                    <!-- card 1 -->
+                    <div class="col-md-4">
+                        <div class="card pj-card">
+                            <div class="pj-img card-img-top">
+                                🏆
+                                <span class="pj-badge gold">🏆 3rd Position — Hackathon</span>
+                            </div>
+                            <div class="card-body pj-body">
+                                <div class="card-title pj-title">Edvora</div>
+                                <div class="card-text pj-desc">Online learning platform — 6 page website built during
+                                    institute hackathon. Team project.</div>
+                                <div class="pj-tags">
+                                    <span class="pj-tag">HTML</span>
+                                    <span class="pj-tag">CSS</span>
+                                    <span class="pj-tag">JavaScript</span>
+                                    <span class="pj-tag">Team Work</span>
+                                </div>
+                                <div class="pj-btns">
+                                    <a href="https://github.com/areebanadir-developer/edvora-website.git"
+                                        target="_blank" class="pj-btn-gh">⌥ GitHub</a>
+                                    <a href="https://edvora-website.netlify.app/" target="_blank"
+                                        class="pj-btn-live">Live Demo →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 2 -->
+                    <div class="col-md-4">
+                        <div class="card pj-card">
+                            <div class="pj-img">
+                                🍔
+                                <span class="pj-badge blue">Internship Project</span>
+                            </div>
+                            <div class="card-body pj-body">
+                                <div class="card-title pj-title">BiteHub</div>
+                                <div class="card-text pj-desc">Multi-page food ordering website with menu, feedback, and
+                                    contact sections.</div>
+                                <div class="pj-tags">
+                                    <span class="pj-tag">HTML</span>
+                                    <span class="pj-tag">CSS</span>
+                                    <span class="pj-tag">Bootstrap</span>
+                                </div>
+                                <div class="pj-btns">
+                                    <a href="https://github.com/areebanadir-developer/internee.pk-virtual-intership2025"
+                                        target="_blank" class="pj-btn-gh">⌥ GitHub</a>
+                                    <a href="https://bitehub-website.netlify.app/" target="_blank"
+                                        class="pj-btn-live">Live Demo →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 3 -->
+
+                    <div class="col-md-4">
+                        <div class="card pj-card">
+                            <div class="pj-img">🌤️</div>
+                            <div class="card-body pj-body">
+                                <div class="card-title pj-title">Weather App</div>
+                                <div class="card-text pj-desc">Real-time weather application fetching live data using
+                                    Weather API.</div>
+                                <div class="pj-tags">
+                                    <span class="pj-tag">HTML</span>
+                                    <span class="pj-tag">CSS</span>
+                                    <span class="pj-tag">JavaScript</span>
+                                    <span class="pj-tag">API</span>
+                                </div>
+                                <div class="pj-btns">
+                                    <a href="https://github.com/areebanadir-developer/internee.pk-virtual-intership2025"
+                                        target="_blank" class="pj-btn-gh">⌥ GitHub</a>
+                                    <a href="https://api-weather-app-0011.netlify.app" target="_blank"
+                                        class="pj-btn-live">Live Demo →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 4 -->
+
+                    <div class="col-md-4">
+                        <div class="card pj-card">
+                            <div class="pj-img">💬</div>
+                            <div class="card-body pj-body">
+                                <div class="card-title pj-title">Real Time Chat App</div>
+                                <div class="card-title pj-desc">Live chat application with real-time messaging
+                                    functionality.</div>
+                                <div class="pj-tags">
+                                    <span class="pj-tag">HTML</span>
+                                    <span class="pj-tag">CSS</span>
+                                    <span class="pj-tag">JavaScript</span>
+                                </div>
+                                <div class="pj-btns">
+                                    <a href="https://github.com/areebanadir-developer/internee.pk-virtual-intership2025"
+                                        target="_blank" class="pj-btn-gh">⌥ GitHub</a>
+                                    <a href="https://realchat-app-website.netlify.app/" target="_blank"
+                                        class="pj-btn-live">Live Demo →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 5 -->
+
+                    <div class="col-md-4">
+                        <div class="card pj-card">
+                            <div class="pj-img">🍰</div>
+                            <div class="card-body pj-body">
+                                <div class="card-title pj-title">Bake & Bloom</div>
+                                <div class="card-title pj-desc">Bakery website with menu, customer reviews, reservation
+                                    and contact form.</div>
+                                <div class="pj-tags">
+                                    <span class="pj-tag">HTML</span>
+                                    <span class="pj-tag">CSS</span>
+                                    <span class="pj-tag">Bootstrap</span>
+                                </div>
+                                <div class="pj-btns">
+                                    <a href="https://github.com/areebanadir-developer/bake-and-bloom.git"
+                                        target="_blank" class="pj-btn-gh">⌥ GitHub</a>
+                                    <a href="https://polite-sundae-e515a0.netlify.app/" target="_blank"
+                                        class="pj-btn-live">Live Demo →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 6 -->
+
+                    <div class="col-md-4">
+                        <div class="card pj-card">
+                            <div class="pj-img">🖱️</div>
+                            <div class="card-body pj-body">
+                                <div class="card-title pj-title">Drag & Drop App</div>
+                                <div class="card-title pj-desc">Interactive drag and drop application built with vanilla
+                                    JavaScript.</div>
+                                <div class="pj-tags">
+                                    <span class="pj-tag">HTML</span>
+                                    <span class="pj-tag">CSS</span>
+                                    <span class="pj-tag">JavaScript</span>
+                                </div>
+                                <div class="pj-btns">
+                                    <a href="https://github.com/areebanadir-developer/internee.pk-virtual-intership2025"
+                                        target="_blank" class="pj-btn-gh">⌥ GitHub</a>
+                                    <a href="https://dropanddrag-website.netlify.app/" target="_blank"
+                                        class="pj-btn-live">Live Demo →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="https://github.com/areebanadir-developer" target="_blank" class="pj-all-btn">View All
+                        Projects on GitHub →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <p class="ct-eyebrow">✦ Get In Touch</p>
+            <h2 class="ct-heading">Contact <em>Me</em></h2>
+            <div class="ct-divider"></div>
+
+            <div class="ct-grid">
+                <div class="ct-left reveal-left">
+                    <div class="ct-left-title">Let's work together!</div>
+                    <div class="ct-left-desc">Have a project in mind or just want to say hello? Feel free to reach out —
+                        I'd love to hear from you!</div>
+
+                    <div class="ct-info">
+                        <div class="ct-info-item">
+                            <div class="ct-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="ct-info-text"><a
+                                    href="mailto:areebanadir68@gmail.com">areebanadir68@gmail.com</a></div>
+                        </div>
+                        <div class="ct-info-item">
+                            <div class="ct-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="ct-info-text">Sukkur, Sindh, Pakistan</div>
+                        </div>
+                        <div class="ct-info-item">
+                            <div class="ct-info-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <div class="ct-info-text">Available for freelance & internships</div>
+                        </div>
+                    </div>
+
+                    <div class="ct-socials">
+                        <a href="https://github.com/areebanadir-developer" target="_blank" class="ct-social">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://pk.linkedin.com/in/areeba-nadir-hussain" target="_blank" class="ct-social">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.fiverr.com/areeba_nadir/" target="_blank" class="ct-social">
+                            <svg width="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.994 6.203h-4.38V5.45c0-1.166.27-1.748 1.47-1.748h2.91V.004h-3.6c-3.48 0-4.74 2.34-4.74 5.04v1.16h-2.1v3.9h2.1V24h4.74V10.103h3.54l.96-3.9z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:areebanadir68@gmail.com" class="ct-social">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="ct-right reveal-right">
+                    <div class="ct-form">
+                        <div class="ct-row">
+                            <input type="text" class="ct-input" placeholder="Your Name">
+                            <input type="email" class="ct-input" placeholder="Your Email">
+                        </div>
+                        <input type="text" class="ct-input" placeholder="Subject">
+                        <textarea class="ct-textarea" placeholder="Your Message..."></textarea>
+                        <button class="ct-submit">Send Message →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center py-4">
+
+                <div class="col-md-4">
+                    <div class="footer-logo">Areeba</div>
+                    <p class="footer-desc">Crafting beautiful web experiences, one line of code at a time.</p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <ul class="footer-links list-unstyled d-flex justify-content-center gap-4 mb-0">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#project">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 text-center text-md-end">
+                    <div class="footer-socials d-flex justify-content-center justify-content-md-end gap-3">
+                        <a href="https://github.com/areebanadir-developer" target="_blank" class="footer-social"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="https://pk.linkedin.com/in/areeba-nadir-hussain" target="_blank"
+                            class="footer-social"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.fiverr.com/areeba_nadir/" target="_blank" class="footer-social">
+                            <svg width="14" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.994 6.203h-4.38V5.45c0-1.166.27-1.748 1.47-1.748h2.91V.004h-3.6c-3.48 0-4.74 2.34-4.74 5.04v1.16h-2.1v3.9h2.1V24h4.74V10.103h3.54l.96-3.9z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:areebanadir68@gmail.com" class="footer-social"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-hr">
+
+            <div class="row py-3">
+                <div class="col text-center">
+                    <p class="footer-copy mb-0">© 2025 Areeba Ansari — All rights reserved</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="modal fade" id="certModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-dark">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-white">Internship Certificate</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="cert1.jpeg" alt="Internship Certificate" class="w-100 rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="certModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-dark">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-white">MS Office Certificate</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="cert2.jpeg" alt="MS Office Certificate" class="w-100 rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
